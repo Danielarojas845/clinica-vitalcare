@@ -1,0 +1,29 @@
+/* Estilos mínimos y ordenados (buenas prácticas) */
+:root {
+--hero-min-h: 340px;
+}
+
+/* Imagen de card consistente */
+.card-img-top {
+height: 200px;
+object-fit: cover;
+}
+
+/* Suaviza anclas al navegar (fallback si JS no carga) */
+html {
+scroll-behavior: smooth;
+}
+
+/* Variación de color para el botón de tema en modo oscuro */
+[data-bs-theme="dark"] #themeToggle {
+color: #fff;
+border-color: #6c757d;
+}
+
+/* Estado visual cuando se aplica el cambio de color en la sección contacto */
+#contacto.alt-bg {
+background: var(--bs-light-bg-subtle, #f8f9fa);
+}
+[data-bs-theme="dark"] #contacto.alt-bg {
+background: #1f1f1f;
+}

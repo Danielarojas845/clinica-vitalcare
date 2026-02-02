@@ -64,7 +64,7 @@ Incluye diseño responsivo, interactividad, buenas prácticas de código y despl
    - **Folder:** /(root)  
 4. Guardar cambios  
 5. Acceder al enlace:  
-   https://danielarojas845.github.io/curriculum_daniela_rojas/
+   https://github.com/Danielarojas845/curriculum_daniela_rojas/tree/main/Desktop/PROYECTOS%20SENCE/curriculum_daniela_rojas
 
 ---
 
